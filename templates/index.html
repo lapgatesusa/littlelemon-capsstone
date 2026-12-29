@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Little Lemon Restaurant</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'LittleLemonAPI/style.css' %}">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Little Lemon</h1>
+    </header>
+    <main>
+        <p>Little Lemon is a family-run Mediterranean restaurant in Chicago,
+           focused on traditional recipes served with a modern twist.</p>
+        <h2>Our API</h2>
+        <p>Registered users can browse the menu and book a table through our API:</p>
+        <ul>
+            <li><code>/api/menu/</code> &mdash; menu items (GET, POST)</li>
+            <li><code>/api/menu/&lt;id&gt;/</code> &mdash; a single menu item (GET, PUT, DELETE)</li>
+            <li><code>/api/bookings/</code> &mdash; table bookings (GET, POST, PUT, DELETE)</li>
+            <li><code>/api/registration/</code> &mdash; register a new user (POST)</li>
+            <li><code>/api/token/login/</code> &mdash; obtain an auth token (POST)</li>
+        </ul>
+        <p>See <strong>Readme.txt</strong> in the project repository for the full list
+           of API paths to test.</p>
+    </main>
+</body>
+</html>
